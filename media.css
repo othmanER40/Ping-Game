@@ -1,0 +1,167 @@
+
+/* ============================= */
+/* TABLETS */
+/* ============================= */
+
+@media (max-width: 768px) {
+  html {
+    font-size: 55%;
+  }
+
+  main {
+    width: 90%;
+    height: 55rem;
+  }
+
+  .player {
+    padding: 7rem 3rem;
+  }
+
+  .name {
+    font-size: 2.8rem;
+  }
+
+  .score {
+    font-size: 6rem;
+  }
+
+  .current {
+    width: 90%;
+    padding: 1.5rem;
+  }
+
+  .current-label {
+    font-size: 1.4rem;
+  }
+
+  .current-score {
+    font-size: 3rem;
+  }
+
+  .btn {
+    font-size: 1.5rem;
+    padding: 0.8rem 1.8rem;
+    white-space: nowrap;
+  }
+
+  .btn--roll {
+    top: 36rem;
+  }
+
+  .btn--hold {
+    top: 43rem;
+  }
+
+  .dice {
+    height: 8rem;
+    top: 17rem;
+  }
+}
+
+/* ============================= */
+/* MOBILE PHONES */
+/* ============================= */
+
+@media (max-width: 480px) {
+  html {
+    font-size: 50%;
+  }
+
+  body {
+    min-height: 100dvh;
+    height: auto;
+    padding: 2rem 0;
+  }
+
+  main {
+    width: 94%;
+    height: 65rem;
+    min-height: 65rem;
+    border-radius: 12px;
+  }
+
+  .player {
+    padding: 10rem 1rem 5rem;
+    flex: 1;
+    min-width: 0;
+  }
+
+  .name {
+    font-size: 2rem;
+    text-align: center;
+    letter-spacing: 0;
+    word-spacing: 0;
+  }
+
+  .score {
+    font-size: 5rem;
+    margin-bottom: auto;
+  }
+
+  .current {
+    width: 100%;
+    padding: 1.5rem 0.5rem;
+  }
+
+  .current-label {
+    font-size: 1.2rem;
+  }
+
+  .current-score {
+    font-size: 2.8rem;
+  }
+
+  .btn {
+    font-size: 1.3rem;
+    padding: 0.8rem 1.5rem;
+    z-index: 5;
+  }
+
+  .btn--new {
+    top: 3rem;
+  }
+
+  .btn--roll {
+    top: 38rem;
+  }
+
+  .btn--hold {
+    top: 45rem;
+  }
+
+  .dice {
+    height: 7rem;
+    top: 24rem;
+    z-index: 2;
+  }
+}
+
+/* ============================= */
+/* VERY SMALL PHONES */
+/* ============================= */
+
+@media (max-width: 350px) {
+  main {
+    width: 96%;
+  }
+
+  .player {
+    padding-left: 0.7rem;
+    padding-right: 0.7rem;
+  }
+
+  .name {
+    font-size: 1.7rem;
+  }
+
+  .score {
+    font-size: 4rem;
+  }
+
+  .btn {
+    font-size: 1.1rem;
+    padding: 0.8rem 1.2rem;
+
+  }
+  
+}
